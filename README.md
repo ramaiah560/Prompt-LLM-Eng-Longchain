@@ -121,8 +121,8 @@ streamlit run app.py
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/prompt-engineering-langchain.git
-cd prompt-engineering-langchain
+git clone https://github.com/ramaiah560/Prompt-LLM-Eng-Longchain.git
+cd Prompt-LLM-Eng-Longchain
 ```
 
 ### 2. Configure Environment & API Keys
@@ -174,7 +174,7 @@ pip install -r requirements.txt
 Passionate about building scalable AI applications, LLM orchestration pipelines, and delightful developer experiences.
 
 - 💼 **LinkedIn**: [Connect with me](https://www.linkedin.com/)
-- 🐙 **GitHub**: [@your-username](https://github.com/)
+- 🐙 **GitHub**: [@ramaiah560](https://github.com/ramaiah560)
 - 📧 **Email**: your.email@example.com
 
 ---
